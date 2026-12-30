@@ -1,24 +1,6 @@
 CITY PULSE V3  |  DPIB
 Agent board and private Command Center
 
-Publish only public/index.html. Keep this ZIP and the private folder off the public site.
-
-SET UP THE TEAM BOARD
-
-1. Keep a backup of your current site. Extract this ZIP on your computer.
-2. In your existing hosting project, replace the current agent homepage with public/index.html. On GitHub Pages, put this file directly in the publishing folder as index.html. Commit the file and wait for deployment. Keep your existing site URL. Remove any old copies of the manager interface from the published site.
-3. Open that URL in a private browser window. Check the sync indicator and compare a known record with your current board. If all updates have expired, select Expired or All updates. Check that no sign-in, add, edit or delete controls appear.
-4. On the manager computer, open private/Manager.html in Chrome or Edge with internet access. Sign in using the Supabase manager account already approved for V2. If local files are blocked, use a separate access-controlled HTTPS location for managers. Keep the manager file and credentials private. Use Manager tools → Sign out after work.
-5. Confirm that the same records appear in both views. For phones, share the agent site URL. Some phone file viewers block scripts.
-
-This is an upgrade for the existing V2 database. The two live pages already use its public project settings. No build, new database or repeat SQL setup is needed if V2 is working. Records stored only in an old browser’s local mode do not transfer automatically.
-
-ACCESS AND DATA
-
-The agent page has no sign-in or link to the Command Center. The existing V2 database allows anonymous reads of shared fields. Anyone with the public project settings can read them. Treat public fields as visible outside your team. Do not include personal details, order IDs, credentials, private emails or internal-only information in city descriptions or ZTP guidance. For staff-only reads, your database must also require viewer authentication.
-
-The manager page uses Supabase Auth and checks ops_is_manager. The existing ops_change function enforces write access. A user created in Supabase Auth also needs the V2 manager assignment. Keep the service-role key out of all HTML files. If the session expires, sign in again.
-
 USING CITY PULSE
 
 • Choose a status tile to filter the feed and map. The initial view prioritises active updates, then upcoming updates, then history. Expiry changes the displayed status and keeps the record available for review.
